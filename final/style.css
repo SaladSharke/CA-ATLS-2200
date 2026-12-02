@@ -267,6 +267,35 @@ h1 {
     background-color: #344331;
 }
 
+.reset-button {
+    padding: 18px 25px;
+
+    background-color: #52654c;
+
+    border: 3px double #a5c99b;
+
+    color: #e2f2d9;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    letter-spacing: 1px;
+}
+
+.reset-button span {
+    color: #d29c42;
+    margin-left: 10px;
+}
+
+.reset-button:hover {
+    background-color: #344331;
+}
+
 .submission-note {
     margin-top: 20px;
 
@@ -423,6 +452,11 @@ footer {
         font-size: 11px;
     }
 
+    .reset-button {
+        padding: 14px 10px;
+        font-size: 11px;
+    }
+
     table {
         font-size: 10px;
     }
@@ -446,5 +480,7 @@ footer {
         font-size: 12px;
     }
 
+
+    /* slop ahh screen sys for CSS, guess I dont need to change this though seems to be kind of working?*/
 
 }

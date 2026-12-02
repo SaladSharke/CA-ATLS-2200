@@ -1,3 +1,5 @@
+// I am genuinely so fkn tired, when I started making this only god and I knew how it worked, after this is done, only god will, holy shit
+
 let form = document.querySelector("form");
 let phoneOutput = document.getElementById("phoneOutput");
 let statusMessage = document.getElementById("statusMessage");
@@ -19,5 +21,39 @@ form.addEventListener("submit", function(event) {
 
             return;
         }
+
+        let asciiCode = Number(code);
+
+        if (asciiCode < 48 || asciiCode > 57) {
+
+            phoneOutput.textContent = "ERROR";
+            statusMessage.textContent =
+                "INVALID INPUT " + i + ".";
+
+            return;
+        }
+
+        let digit = String.fromCharCode(asciiCode);
+        phoneNumber = phoneNumber + digit;
+
+
+
+
     }
-}
+
+// disp
+    phoneOutput.textContent = phoneNumber;
+    statusMessage.textContent = "INPUT RECIEVED";
+});
+//endfirst
+
+
+form.addEventListener("reset", function() {
+
+    phoneOutput.textContent = "AWAITING INPUT";
+    statusMessage.textContent = "NOT RECEIVED";
+
+});
+//endsecond
+
+//endthird
