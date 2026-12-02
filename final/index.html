@@ -1,0 +1,201 @@
+
+<!-- God help my sleep schedule, as for some reason every project course I have has decided that Thursday is THE DAY -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telephone Registration System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="terminal">
+
+        <header>
+            <p>SLOP PERSONAL COMPUTER</p>
+            <p>TELECOMMUNICATIONS DATA SYSTEM V1.04</p>
+            <hr>
+
+            <h1>TELEPHONE REGISTRATION</h1>
+
+            <p>USER INPUT INTERFACE</p>
+            <p>------------------------------------------</p>
+        </header>
+
+        <!-- redone -->
+
+        <main>
+
+            <section class="instructions">
+
+                <p>*** INPUT INSTRUCTIONS ***</p>
+
+                <p>
+                    ENTER YOUR TELEPHONE NUMBER USING
+                    ASCII DECIMAL CHARACTER REPRESENTATION
+                    AS FOR SOME REASON THATS OUR ONLY WAY TO READ IT LOL.
+                </p>
+
+                <p>
+                    EACH NUMERICAL CHARACTER MUST BE
+                    CONVERTED INTO ITS CORRESPONDING
+                    TWO-DIGIT ASCII DECIMAL VALUE.
+                </p>
+
+                <p>
+                    EXAMPLE: THE NUMBER 0 IS REPRESENTED
+                    BY ASCII DECIMAL VALUE 48, USE THE PROVIDED CHART.
+                </p>
+
+                <p>------------------------------------------</p>
+
+            </section>
+
+            <!-- redone to be less cliche ehh -->
+
+            <section class="input-section">
+
+                <p>ENTER TELEPHONE DATA:</p>
+
+                <form>
+
+                    <div class="input-grid">
+
+                        <div class="input-group">
+                            <label for="digit1">01:</label>
+                            <input type="text" id="digit1" maxlength="2">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="digit2">02:</label>
+                            <input type="text" id="digit2" maxlength="2">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="digit3">03:</label>
+                            <input type="text" id="digit3" maxlength="2">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="digit4">04:</label>
+                            <input type="text" id="digit4" maxlength="2">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="digit5">05:</label>
+                            <input type="text" id="digit5" maxlength="2">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="digit6">06:</label>
+                            <input type="text" id="digit6" maxlength="2">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="digit7">07:</label>
+                            <input type="text" id="digit7" maxlength="2">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="digit8">08:</label>
+                            <input type="text" id="digit8" maxlength="2">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="digit9">09:</label>
+                            <input type="text" id="digit9" maxlength="2">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="digit10">10:</label>
+                            <input type="text" id="digit10" maxlength="2">
+                        </div>
+
+                    </div>
+
+                    <p>------------------------------------------</p>
+
+                    <p>OPTIONS:</p>
+
+                    <button type="submit" class="submit-button">
+                        [1] SUBMIT NUMBER
+                    </button>
+
+                    <button type="reset" class="reset-button">
+                        [2] CLEAR INPUT
+                    </button>
+
+                    <p>------------------------------------------</p>
+
+                </form>
+
+            </section>
+
+            <!-- redone -->
+
+            <section class="output-section">
+
+                <p>TELECOMMUNICATIONS SYSTEM OUTPUT:</p>
+
+                <p>INPUTTED PHONE NUMBER:</p>
+
+                <h2 id="phoneOutput">AWAITING INPUT...</h2>
+
+                <p id="statusMessage">NO DATA RECEIVED.</p>
+
+                <p>------------------------------------------</p>
+
+            </section>
+
+            <section class="reference-section">
+
+                <p>ASCII DECIMAL REFERENCE TABLE</p>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>CHAR</th>
+                            <th>DECIMAL</th>
+                            <th>HEX</th>
+                            <th>BINARY</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr><td>0</td><td>48</td><td>30</td><td>00110000</td></tr>
+                        <tr><td>1</td><td>49</td><td>31</td><td>00110001</td></tr>
+                        <tr><td>2</td><td>50</td><td>32</td><td>00110010</td></tr>
+                        <tr><td>3</td><td>51</td><td>33</td><td>00110011</td></tr>
+                        <tr><td>4</td><td>52</td><td>34</td><td>00110100</td></tr>
+                        <tr><td>5</td><td>53</td><td>35</td><td>00110101</td></tr>
+                        <tr><td>6</td><td>54</td><td>36</td><td>00110110</td></tr>
+                        <tr><td>7</td><td>55</td><td>37</td><td>00110111</td></tr>
+                        <tr><td>8</td><td>56</td><td>38</td><td>00111000</td></tr>
+                        <tr><td>9</td><td>57</td><td>39</td><td>00111001</td></tr>
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+        <footer>
+
+            <hr>
+
+            <p>SLOP PERSONAL COMPUTER</p>
+            <p>END OF SLOP DISPLAY</p>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
