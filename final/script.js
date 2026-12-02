@@ -30,7 +30,7 @@ form.addEventListener("submit", function(event) {
 
             phoneOutput.textContent = "ERROR";
             statusMessage.textContent =
-                "INVALID INPUT " + i + ".";
+                "INVALID INPUT";
 
             return;
         }
