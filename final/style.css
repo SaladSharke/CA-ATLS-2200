@@ -485,45 +485,28 @@ footer {
 
     /* adding the fkn drop down for dialog menu, think should be setup */
 
-    dialog {
-        width: 80%;
-        height: 80%;
-
-        background-color: black;
-        color: lime;
-
-        border: 3px solid lime;
-        padding: 25px;
-
+    dialog h2 {
+        font-size: 16px;
         overflow-y: auto; /* should fix the side crunch */
 
     }
 
+    .reference-section
     dialog button {
-        background-color: black;
-        color: lime;
-        border: 1px solid lime;
-        padding: 12px;
-        cursor: pointer;
-        margin-top: 15px;
+        padding: 14px 10px;
+        font-size: 15px;
     }
 
     dialog  th {
-        border: 1px solid lime;
         padding: 10px;
-        text-align: center;
     }
 
         dialog  td {
-        border: 1px solid lime;
         padding: 10px;
-        text-align: center;
     }
 
     dialog table {
-        width: 100%;
-        border-collapse: collapse;
-        margin-bottom: 25px;
+        font-size: 15px;
     }
 
 
