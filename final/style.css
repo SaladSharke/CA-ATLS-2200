@@ -238,63 +238,7 @@ h1 {
     margin-bottom: 20px;
 }
 
-.submit-button {
-    padding: 18px 25px;
 
-    background-color: #52654c;
-
-    border: 3px double #a5c99b;
-
-    color: #e2f2d9;
-
-    font-family: "Courier New", monospace;
-
-    font-size: 14px;
-
-    font-weight: bold;
-
-    cursor: pointer;
-
-    letter-spacing: 1px;
-}
-
-.submit-button span {
-    color: #d29c42;
-    margin-left: 10px;
-}
-
-.submit-button:hover {
-    background-color: #344331;
-}
-
-.reset-button {
-    padding: 18px 25px;
-
-    background-color: #52654c;
-
-    border: 3px double #a5c99b;
-
-    color: #e2f2d9;
-
-    font-family: "Courier New", monospace;
-
-    font-size: 14px;
-
-    font-weight: bold;
-
-    cursor: pointer;
-
-    letter-spacing: 1px;
-}
-
-.reset-button span {
-    color: #d29c42;
-    margin-left: 10px;
-}
-
-.reset-button:hover {
-    background-color: #344331;
-}
 
 .submission-note {
     margin-top: 20px;
@@ -447,15 +391,7 @@ footer {
         font-size: 20px;
     }
 
-    .submit-button {
-        padding: 14px 10px;
-        font-size: 11px;
-    }
 
-    .reset-button {
-        padding: 14px 10px;
-        font-size: 11px;
-    }
 
     table {
         font-size: 10px;
@@ -485,30 +421,74 @@ footer {
 
     /* adding the fkn drop down for dialog menu, think should be setup */
 
-    dialog h2 {
-        font-size: 16px;
-        overflow-y: auto; /* should fix the side crunch */
+/* moving all buttons */
 
+    .submit-button {
+        padding: 18px 25px;
+
+        background-color: #52654c;
+
+        border: 3px double #a5c99b;
+
+        color: #e2f2d9;
+
+        font-family: "Courier New", monospace;
+
+        font-size: 14px;
+
+        font-weight: bold;
+
+        cursor: pointer;
+
+        letter-spacing: 1px;
     }
 
-    .reference-section
-    dialog button {
+    .submit-button span {
+        color: #d29c42;
+        margin-left: 10px;
+    }
+
+    .submit-button:hover {
+        background-color: #344331;
+    }
+
+    .reset-button {
+        padding: 18px 25px;
+
+        background-color: #52654c;
+
+        border: 3px double #a5c99b;
+
+        color: #e2f2d9;
+
+        font-family: "Courier New", monospace;
+
+        font-size: 14px;
+
+        font-weight: bold;
+
+        cursor: pointer;
+
+        letter-spacing: 1px;
+    }
+
+    .reset-button span {
+        color: #d29c42;
+        margin-left: 10px;
+    }
+
+    .reset-button:hover {
+        background-color: #344331;
+    }
+
+    .submit-button {
         padding: 14px 10px;
-        font-size: 15px;
+        font-size: 11px;
     }
 
-    dialog  th {
-        padding: 10px;
+    .reset-button {
+        padding: 14px 10px;
+        font-size: 11px;
     }
-
-        dialog  td {
-        padding: 10px;
-    }
-
-    dialog table {
-        font-size: 15px;
-    }
-
-
 
 }
