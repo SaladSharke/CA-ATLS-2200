@@ -483,4 +483,28 @@ footer {
 
     /* slop ahh screen sys for CSS, guess I dont need to change this though seems to be kind of working?*/
 
+    /* adding the fkn drop down for dialog menu, think should be setup */
+
+    dialog {
+        width: 80%;
+        height: 80%;
+
+        background-color: black;
+        color: lime;
+
+        border: 3px solid lime;
+        padding: 25px;
+
+        overflow-y: auto; /* should fix the side crunch */
+
+    }
+
+    dialog table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 25px;
+    }
+
+
+
 }
