@@ -56,6 +56,13 @@ form.addEventListener("reset", function() {
 });
 //endsecond
 
+function openTable() {
+    
+}
+
+function closeTable() {
+
+}
 //endthird
 
 // appears to be fully working

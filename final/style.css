@@ -499,6 +499,27 @@ footer {
 
     }
 
+    dialog button {
+        background-color: black;
+        color: lime;
+        border: 1px solid lime;
+        padding: 12px;
+        cursor: pointer;
+        margin-top: 15px;
+    }
+
+    dialog  th {
+        border: 1px solid lime;
+        padding: 10px;
+        text-align: center;
+    }
+
+        dialog  td {
+        border: 1px solid lime;
+        padding: 10px;
+        text-align: center;
+    }
+
     dialog table {
         width: 100%;
         border-collapse: collapse;
