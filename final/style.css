@@ -1,4 +1,4 @@
-
+/* this page hurt me */
 /* ==============================
    GENERAL PAGE STYLING
 ============================== */
@@ -479,6 +479,7 @@ footer {
     #statusMessage {
         font-size: 12px;
     }
+}
 
 
     /* slop ahh screen sys for CSS, guess I dont need to change this though seems to be kind of working?*/
@@ -498,6 +499,10 @@ footer {
         overflow-y: auto;
     }
 
+    dialog h2 {
+        color: #d29c42;
+    }
+
     dialog button {
         background-color: black;
         color: #a5c99b;
@@ -511,8 +516,11 @@ footer {
         background-color: rgba(0, 0, 0, 0.85);
     }
 
-    dialog tbody tr:nth-child(even) td {
-        background-color: #19231b;
+    dialog table {
+        width: 100%;
+        background-color: #111813;
+        border-collapse: collapse;
+        margin-bottom: 25px;
     }
 
     dialog th {
@@ -531,12 +539,6 @@ footer {
         text-align: center;
     }
 
-    dialog table {
-        width: 100%;
-        background-color: #111813;
-        border-collapse: collapse;
-        margin-bottom: 25px;
+    dialog tbody tr:nth-child(even) td {
+        background-color: #19231b;
     }
-
-
-}
