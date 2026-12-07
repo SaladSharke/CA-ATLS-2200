@@ -57,11 +57,11 @@ form.addEventListener("reset", function() {
 //endsecond
 
 function openTable() {
-    
+    document.getElementById("asciiTable").showModal();
 }
 
 function closeTable() {
-
+    document.getElementById("asciiTable").close();
 }
 //endthird
 
