@@ -489,20 +489,19 @@ footer {
         width: 80%;
         height: 80%;
 
-        background-color: black;
-        color: black;
+        background-color: #000000;
+        color: #a5c99b;
 
         border: 3px solid rgb(19, 32, 19);
         padding: 25px;
 
-        overflow-y: auto; /* should fix the side crunch */
-
+        overflow-y: auto;
     }
 
     dialog button {
         background-color: black;
-        color: lime;
-        border: 1px solid lime;
+        color: #a5c99b;
+        border: 1px solid #a5c99b;
         padding: 12px;
         cursor: pointer;
         margin-top: 15px;
@@ -512,20 +511,29 @@ footer {
         background-color: rgba(0, 0, 0, 0.85);
     }
 
-    dialog  th {
-        border: 1px solid lime;
+    dialog tbody tr:nth-child(even) td {
+        background-color: #19231b;
+    }
+
+    dialog th {
+        background-color: #222a20;
+        color: #d29c42;
+        border: 1px solid #52654c;
         padding: 10px;
         text-align: center;
     }
 
-        dialog  td {
-        border: 1px solid lime;
+    dialog td {
+        background-color: #111813;
+        color: #a5c99b;
+        border: 1px solid #52654c;
         padding: 10px;
         text-align: center;
     }
 
     dialog table {
         width: 100%;
+        background-color: #111813;
         border-collapse: collapse;
         margin-bottom: 25px;
     }
